@@ -14,9 +14,9 @@
             </div>
 
             <div class="flex flex-wrap items-center gap-2.5">
-                <span id="badge-mcu-status" data-mcu-name="{{ $station->mcu_type }}"
+                <span id="badge-mcu-status" data-mcu-name="ESP8266"
                     class="inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-semibold {{ $station->status === 'online' ? 'bg-[#dcf3e7] text-[#156d4f]' : 'bg-[#fee2e2] text-[#991b1b]' }}">
-                    {{ $station->mcu_type }} {{ $station->status === 'online' ? 'Online' : 'Offline' }}
+                    ESP8266 {{ $station->status === 'online' ? 'Online' : 'Offline' }}
                 </span>
                 <span id="live-sync-status"
                     class="inline-flex items-center rounded-full bg-[#e5e7eb] px-2.5 py-1 text-xs font-semibold text-[#4b5563]">
